@@ -1,0 +1,14 @@
+.container {
+  display: flex;
+  justify-content: space-around;
+}
+
+.st2, .v1, .mystyle1 {
+  flex: 1;
+  padding: 10px;
+}
+
+.v1 {
+  border-left: 3px solid green;
+  border-right: 3px solid green;
+}
